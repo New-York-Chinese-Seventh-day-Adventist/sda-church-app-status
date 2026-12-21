@@ -79,10 +79,14 @@ sites:
     slug: chinese-hymnal
     url: https://m.zgaxr.com/index.php?m=content&c=index&a=lists&catid=59
     method: HEAD
+  # EGW Writings' reading pages (text.egwwritings.org) answer scripts with a
+  # Cloudflare challenge, HTTP 403, while people in a browser get through (app
+  # issue #965). Its API isn't challenged, and the app's Library loads covers
+  # from it, so the check reads one: Steps to Christ's, which redirects to
+  # EGW's media server. It's down on a 404 (the book is gone) or an error.
   - name: EGW Writings
     slug: egw-writings
-    url: https://text.egwwritings.org/
-    method: HEAD
+    url: https://a.egwwritings.org/covers/108?type=small
 
 # The dashboard, on GitHub Pages. app.nyccsda.org/status leads here through a
 # Cloudflare redirect rule ("The short address" in docs/operations/status-page.md).
