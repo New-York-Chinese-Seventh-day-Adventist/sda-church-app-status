@@ -67,7 +67,7 @@ sites:
   # from counting as an older app.
   - name: Bulletin API
     slug: bulletin-api
-    url: https://script.google.com/macros/s/AKfycbzBDlptzh5JpDyAiucJBXO4pQXe2hy2X3DL_1t6NixK-2tV3md_WbyhdDAtCGvGCwzX/exec?changeovers=1&client=check
+    url: https://script.google.com/macros/s/AKfycbxN9zD_y3s3KcdXlT0RTbtRQPRlsVPcQJYPCuKXlArqrBEmrwKikAgkZjqKmtwrHnJR_Q/exec?changeovers=1&client=check
     __dangerous__body_down_if_text_missing: '"ok":true'
   # The printed bulletins' Apps Script fetches every verse here when staff
   # make a bulletin (app issue #771). John 3 in the BSB, as the script reads it.
